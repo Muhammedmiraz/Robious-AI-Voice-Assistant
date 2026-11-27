@@ -1,0 +1,36 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+
+# AI models and downloads
+models/
+*.pt
+*.pth
+*.onnx
+
+# Local audio recordings and generated audio
+audio/*.mp3
+audio/*.wav
+*.mpeg
+
+# Temporary files and logs
+*.tmp
+*.log
+
+# Secrets
+.env
+
+# VS Code local settings
+.vscode/
+
+# Large model archives
+*.zip
+
+# Root audio test files
+*.mp3
+*.wav
